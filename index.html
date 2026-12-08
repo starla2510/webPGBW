@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 
 <head>
     <meta charset="UTF-8">
@@ -9,6 +9,12 @@
 
     <!-- swiper js -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@14.4.0/swiper-bundle.min.css">
+
+    <!-- hover css -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/hover.css/2.3.1/css/hover-min.css">
+
+    <!-- google font -->
+    <link href='https://fonts.googleapis.com/css?family=Playfair Display' rel='stylesheet'>
 </head>
 
 <body>
@@ -18,7 +24,6 @@
 
         <button class="toggle" id="toggle" aria-label="Menu">&#9776;</button>
 
-        <!-- OPTION -->
         <div class="option" id="option">
             <a href="#home">Home</a>
             <a href="#about">About</a>
@@ -26,13 +31,13 @@
         </div>
     </nav>
 
+    <!-- HERO -->
     <section class="hero" id="home">
         <div class="swiper mainSwiper">
             <div class="swiper-wrapper">
-                <div class="swiper-slide"><img src="assets/BG_2.png" alt=""></div>
+                <div class="swiper-slide"><img src="assets/underccover.png" alt=""></div>
                 <div class="swiper-slide"><img src="assets/aaaf1fac54579823be2903d65ea9a0e5.jpg" alt=""></div>
                 <div class="swiper-slide"><img src="assets/2b433517b9573e7afedd59a2ce23032e.jpg" alt=""></div>
-
             </div>
             <div class="swiper-pagination"></div>
             <div class="swiper-button-prev"></div>
@@ -41,28 +46,98 @@
             <div id="swarm-root"></div>
 
             <div class="thumbs">
-                <a class="thumb" href="game1.html"><img src="assets/BG_2.png" alt="">
+                <a class="thumb hvr-bob" href="game1.html">
+                    <img src="assets/underccover.png" alt="Game 1">
                     <span>game 1</span>
                 </a>
-                <a class="thumb" href="game2.html"><img src="assets/aaaf1fac54579823be2903d65ea9a0e5.jpg" alt="">
-                    <span>game 2</span></a>
-                <a class="thumb" href="game3.html"><img src="assets/2b433517b9573e7afedd59a2ce23032e.jpg" alt="">
-                    <span>game 3</span></a>
+                <a class="thumb hvr-bob" href="game2.html">
+                    <img src="assets/aaaf1fac54579823be2903d65ea9a0e5.jpg" alt="Game 2">
+                    <span>game 2</span>
+                </a>
+                <a class="thumb hvr-bob" href="game3.html">
+                    <img src="assets/2b433517b9573e7afedd59a2ce23032e.jpg" alt="Game 3">
+                    <span>game 3</span>
+                </a>
             </div>
         </div>
-
     </section>
 
+    <!-- ABOUT -->
+    <section class="about top" id="about">
+        <h1>About Us</h1>
+        <div class="isiAbout">
+            <div class="textAbout">
+                <h2 class="h2">Who Are We?</h2>
+                <p>
+                    ASHBOUND Studio adalah proyek pengembangan game berbasis web yang digagas oleh dua mahasiswa
+                    Politeknik Negeri Media Kreatif. Berawal dari tugas perkuliahan, kami menjadikan proyek ini sebagai
+                    ruang untuk belajar, bereksperimen, dan mewujudkan ide menjadi game yang dapat dimainkan langsung
+                    melalui browser.
+                </p>
+                <h2 class="h2">Why We Build</h2>
+                <p>
+                    Kami ingin sebuah game dapat dimainkan dengan mudah tanpa perlu instalasi tambahan. Kami berfokus
+                    pada pengembangan game berbasis web sebagai bagian dari tugas akhir mata kuliah Pengembangan Game
+                    Berbasis Web (PGBW).
+                </p>
+            </div>
+            <div class="imageAboutWrap">
+                <div class="imageAbout" data-tilt data-tilt-scale="1.1">
+                    <img src="assets/sultan.jpeg" alt="Sultan Fatir">
+                    <p><span id="typed-sultan"></span></p>
+                </div>
+                <div class="imageAbout" data-tilt data-tilt-scale="1.1">
+                    <img src="assets/aaaf1fac54579823be2903d65ea9a0e5.jpg" alt="Ra'afi Malik">
+                    <p><span id="typed-raafi"></span></p>
+                </div>
+            </div>
+        </div>
+    </section>
 
+    <!-- MERCH -->
+    <section class="merch top" id="merch">
+        <h1>Our Merch By DomusAurea</h1>
+        <div class="MerchWrap">
+            <div class="imgMerchWrap">
+                <img src="assets/65764.png" alt="Pin Custom">
+                <p>Pin Custom</p>
+                <a class="play hvr-bounce-to-right" href="https://www.instagram.com/domus.merch/">buy here</a>
+            </div>
+            <div class="imgMerchWrap">
+                <img src="assets/65765.png" alt="Keyhain">
+                <p>Keyhain</p>
+                <a class="play hvr-bounce-to-right" href="https://www.instagram.com/domus.merch/">buy here</a>
+            </div>
+            <div class="imgMerchWrap">
+                <img src="assets/65766.png" alt="Thumbler">
+                <p>Thumbler</p>
+                <a class="play hvr-bounce-to-right" href="https://www.instagram.com/domus.merch/">buy here</a>
+            </div>
+            <div class="imgMerchWrap">
+                <img src="assets/65767.png" alt="ToteBag Custom">
+                <p>ToteBag Custom</p>
+                <a class="play hvr-bounce-to-right" href="https://www.instagram.com/domus.merch/">buy here</a>
+            </div>
+            <div class="imgMerchWrap">
+                <img src="assets/65768.png" alt="T-shirt">
+                <p>T-shirt</p>
+                <a class="play hvr-bounce-to-right" href="https://www.instagram.com/domus.merch/">buy here</a>
+            </div>
+        </div>
+    </section>
 
-
-
-    <!-- swiper js -->
+    <!-- LIBRARY (urutan penting: library dulu, baru script milikmu) -->
     <script src="https://cdn.jsdelivr.net/npm/swiper@14.4.0/swiper-bundle.min.js"></script>
-    <script type="module" src="script.js"></script>
-    <script type="module" src="navbar.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vanilla-tilt@1.8.1/dist/vanilla-tilt.min.js"></script>
 
-    <!-- cursor -->
+    <!-- SCRIPT MILIKMU -->
+    <script type="module" src="script.js"></script>
+    <script src="animasi.js"></script>
+
+    <!-- cursor (hanya jalan di localhost) -->
     <script type="module" src="/swarm-entry.jsx"></script>
 </body>
 

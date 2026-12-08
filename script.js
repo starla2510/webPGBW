@@ -23,3 +23,26 @@ const swiper = new Swiper('.swiper', {
   },
   autoplay: true
 });
+
+
+// typed js
+
+document.addEventListener("DOMContentLoaded", () => {
+    const sharedOptions = {
+        typeSpeed: 60,
+        backSpeed: 60,
+        backDelay: 2000,
+        startDelay: 300,
+        loop: true
+    };
+
+    new Typed("#typed-sultan", {
+        ...sharedOptions,
+        strings: ["Sultan Fatir", "Artist"]
+    });
+
+    new Typed("#typed-raafi", {
+        ...sharedOptions,
+        strings: ["Ra'afi Malik", "Programmer"]
+    });
+});

@@ -1,3 +1,16 @@
+:root {
+    --primary: #8b0000;
+    --bg: #0a0a0a;
+    --second: #7A1F1A;
+    --hover: #EAA74C;
+    --judul: #FDBA6B;
+    --text: #F5EFE6;
+    --status: #B8A79A;
+
+
+    scroll-behavior: smooth;
+}
+
 
 body {
   height: auto;
@@ -18,7 +31,7 @@ body {
   inset: 0;
   background-size: cover;
   background-position: center;
-  filter: blur(1px) brightness(.8) grayscale(100%);
+  filter: blur(5px) brightness(.8) grayscale(100%);
 }
 
 .game-body {
@@ -40,7 +53,7 @@ body {
 .game-info h1 {
   margin: 0 0 1rem;
   font-size: 3rem;
-  color: #d62828;
+  color: var(--judul);
 }
 
 .game-info p {
@@ -58,9 +71,9 @@ body {
   border-radius: 10px;
 }
 
-.play:hover {
+/* .play:hover {
   background: var(--primary);
-}
+} */
 
 /* Tombol kembali, kiri bawah */
 .back {
@@ -78,8 +91,20 @@ body {
 }
 
 .back:hover {
-  border-color: white;
+  border-color: var(--hover);
 }
+
+
+/* Tombol PLAY: bounce to right */
+
+
+.play.hvr-bounce-to-right:before {
+  background: var(--hover);      /* warna yang menyapu dari kiri ke kanan */
+  border-radius: inherit;   /* supaya sudut sapuan ikut membulat */
+}
+
+
+
 
 @media (max-width: 768px) {
   .game-body {

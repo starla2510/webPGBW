@@ -1,7 +1,13 @@
 :root {
     --primary: #8b0000;
     --bg: #0a0a0a;
-    --second: #345235;
+    --second: #7A1F1A;
+    --hover: #EAA74C;
+    --judul: #FDBA6B;
+    --text: #F5EFE6;
+    --status: #B8A79A;
+
+
     scroll-behavior: smooth;
 }
 
@@ -10,8 +16,9 @@ body {
     padding: 0;
     max-width: 100%;
     height: 300vh;
-    color: var(--bg);
-    font-family: Arial, Helvetica, sans-serif;
+    color: var(--text);
+    background-color: var(--bg);
+    font-family: 'Playfair Display';
 }
 
 /* ==================== NAVBAR ==================== */
@@ -30,17 +37,17 @@ nav {
     padding: 0.8rem 1.5rem;
     background: rgba(255, 255, 255, 0.1);
     backdrop-filter: blur(20px);
-    border: 1px solid rgba(255, 255, 255, 0.2);
+    border: 2px solid rgba(199, 0, 0, 0.2);
     border-radius: 50px;
 }
 
 nav a {
-    color: white;
+    color: var(--text);
     text-decoration: none;
 }
 
 .nama {
-    font-style: italic;
+    font-style:  'Playfair Display', italic;
     font-size: 1.6rem;
     letter-spacing: 1px;
     font-weight: 900;
@@ -53,7 +60,7 @@ nav a {
 }
 
 .option a:hover {
-    color: var(--primary);
+    color: var(--hover);
 }
 
 /* Tombol hamburger (hanya tampil di mobile) */
@@ -61,7 +68,7 @@ nav a {
     display: none;
     background: none;
     border: none;
-    color: white;
+    color: var(--text);
     font-size: 1.8rem;
     cursor: pointer;
 }
@@ -110,16 +117,14 @@ nav a {
 .thumb {
     width: 130px;
     position: relative;
-    height: 75px;   
+    height: 75px;
     border-radius: 6px;
     overflow: hidden;
 }
 
-.thumbs :hover {
-    -ms-transform: scale(1.2); /* IE 9 */
-  -webkit-transform: scale(1.2); /* Safari 3-8 */
-  transform: scale(1.1);
-}
+
+
+
 .thumb span {
     position: absolute;
     left: 0;
@@ -142,6 +147,116 @@ nav a {
     display: block;
     filter: brightness(0.4)
 }
+
+
+
+.top {
+    padding: 1rem;
+    min-height: 100vh;
+    box-sizing: border-box;
+}
+
+.top h1 {
+    margin-bottom: 5rem;
+    margin-top: 6rem;
+    text-align: center;
+    color: var(--judul);
+
+}
+
+.isiAbout {
+    display: flex;
+    justify-content: space-between;
+}
+
+.textAbout {
+    width: 30vw;
+    margin-left: 1rem;
+    color: var(--text);
+    flex-direction: column;
+}
+
+.textAbout p  {
+    letter-spacing: 1px;
+}
+
+.h2 {
+    color: var(--judul);
+}
+
+.textAboutJudul {
+    font-size: 1.5rem;
+}
+
+.imageAboutWrap {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 2rem;
+
+}
+
+.imageAbout {
+    margin: 5px 20px;
+
+}
+
+.imageAbout p {
+    text-align: center;
+    color: var(--hover);
+    font-size: 1.4rem;
+     min-height: 1.8em;
+}
+
+.imageAbout img {
+    height: 50vh;
+    width: 20vw;
+}
+
+.MerchWrap {
+    flex-wrap: wrap;
+    display: flex;
+    padding: 20px;
+    margin: 0 auto;
+    gap: 24px;
+    justify-content: center;
+}
+
+.imgMerchWrap {
+    margin: 1rem;
+    justify-content: center;
+    display: block;
+    align-items: center;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.imgMerchWrap img {
+    height: 220px;
+}
+
+.imgMerchWrap p {
+    text-align: center;
+}
+
+.play {
+    display: inline-block;
+    padding: 0.7rem 2rem;
+    color: var(--text);
+    text-decoration: none;
+    font-weight: 200;
+    background: var(--second);
+    border-radius: 10px;
+}
+
+.play.hvr-bounce-to-right:before {
+    background: var(--hover);
+    /* warna yang menyapu dari kiri ke kanan */
+    border-radius: inherit;
+    /* supaya sudut sapuan ikut membulat */
+}
+
 
 /* ==================== MOBILE ==================== */
 @media (max-width: 768px) {
@@ -175,5 +290,24 @@ nav a {
         right: 0.8rem;
         bottom: 0.8rem;
         gap: .5rem;
+    }
+
+    .isiAbout {
+        flex-direction: column;
+    }
+
+    .textAbout {
+        width: auto;
+        margin: 0;
+    }
+
+    .imageAboutWrap {
+        flex-direction: column;
+        padding: 1rem 0;
+    }
+
+    .imageAbout img {
+        width: 30vw;
+        height: auto;
     }
 }
