@@ -59,6 +59,8 @@ body {
 .game-info p {
   line-height: 1.6;
   margin: 0 0 1.5rem;
+  letter-spacing: 1px;
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
 }
 
 .play {
@@ -66,8 +68,8 @@ body {
   padding: 0.7rem 2rem;
   color: white;
   text-decoration: none;
-  font-weight: 600;
   background: rgba(255, 255, 255, 0.15);
+  border: 1px solid var(--primary);
   border-radius: 10px;
 }
 

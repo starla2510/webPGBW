@@ -38,11 +38,11 @@ document.addEventListener("DOMContentLoaded", () => {
 
     new Typed("#typed-sultan", {
         ...sharedOptions,
-        strings: ["Sultan Fatir", "Artist"]
+        strings: ["Sultan Fatir",  '<span class="ubah">Artist</span>']
     });
 
     new Typed("#typed-raafi", {
         ...sharedOptions,
-        strings: ["Ra'afi Malik", "Programmer"]
+        strings: ["Ra'afi Malik", '<span class="ubah">Programmer</span>']
     });
 });
